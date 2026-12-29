@@ -7,7 +7,7 @@ AVIRMATH AI turns one lesson file into a narrated, captioned, chaptered animated
 page and an SEO pack, with every number on screen produced by tested code. Six lessons are
 published; the catalogue has twenty-one.
 
-- **Website:** https://avirmath-site.vercel.app
+- **Website:** https://avirmathai.vercel.app
 - **Videos:** https://www.youtube.com/@gangadeviai
 - **Architecture reference:** [docs/AVIRMATH_AI_Architecture.md](docs/AVIRMATH_AI_Architecture.md)
 - **Plain-language explainer:** [docs/AVIRMATH_AI_Explained_Simply.md](docs/AVIRMATH_AI_Explained_Simply.md)
